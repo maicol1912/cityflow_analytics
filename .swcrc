@@ -1,0 +1,43 @@
+{
+    "$schema": "https://swc.rs/schema.json",
+    "jsc": {
+        "parser": {
+            "syntax": "typescript",
+            "tsx": false,
+            "decorators": true,
+            "dynamicImport": true
+        },
+        "transform": {
+            "legacyDecorator": true,
+            "decoratorMetadata": true
+        },
+        "target": "es2023",
+        "baseUrl": ".",
+        "paths": {
+            "@cityflow/analytics": [
+                "libs/analytics/src"
+            ],
+            "@cityflow/common": [
+                "libs/common/src"
+            ],
+            "@cityflow/gtfs": [
+                "libs/gtfs/src"
+            ],
+            "@cityflow/message-broker": [
+                "libs/message-broker/src"
+            ]
+        },
+        "keepClassNames": true,
+        "externalHelpers": false
+    },
+    "module": {
+        "type": "commonjs",
+        "strict": true,
+        "strictMode": true
+    },
+    "sourceMaps": true,
+    "exclude": [
+        "node_modules",
+        "dist"
+    ]
+}
